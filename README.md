@@ -1,6 +1,8 @@
 # Arus Valas Teduh
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--forex--week--01-6c3df5)](https://make.fun/c/predicted-forex-week-01)
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/yuzzally/arus-valas-teduh/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/yuzzally/arus-valas-teduh/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
 [![repo](https://img.shields.io/badge/github-yuzzally%2Farus--valas--teduh-24292f)](https://github.com/yuzzally/arus-valas-teduh)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![node](https://img.shields.io/badge/node-%3E%3D22-339933)](node/package.json)
