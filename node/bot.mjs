@@ -1,4 +1,5 @@
 // Arus Valas Teduh: a calm major-pair forex trend bot for predicted-forex-week-01.
+// Revision pass 28 Dec: re-checked caps and flatten window before submit.
 // Node 22+, standard library only. Runs on the entrant's own machine against
 // predicted.gg; the make.fun sandbox only copies PREDICTED.json (see ../main.ts).
 //
